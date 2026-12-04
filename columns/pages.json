@@ -94,5 +94,9 @@
  {
   "title": "지게차보험",
   "slug": "forklift"
+ },
+ {
+  "title": "보험가액",
+  "slug": "insured-value"
  }
 ]
